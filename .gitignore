@@ -1,0 +1,20 @@
+# Hygiene baseline (repo-hygiene 2026-12-12). No secrets, caches or scratch output in git.
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+.venv/
+venv/
+.idea/
+*.log
+*.tmp
+*.swp
+tmp/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
